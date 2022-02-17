@@ -12,7 +12,7 @@ ii. Check `customIndexHtml`
 
 iii. Open the newly generated `index.html` in the root directory and add this line inside <head>
 
-`<script src="https://cdn.jsdelivr.net/npm/mind-ar@1.1.2/dist/mindar-image.prod.js"></script>`
+`<script src="https://cdn.jsdelivr.net/npm/mind-ar@1.1.4/dist/mindar-image.prod.js"></script>`
 
 ### 2. Disable VR
 i. In `Project Settings`, uncheck "enable" under VR section
